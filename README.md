@@ -18,13 +18,30 @@
 | Stat | Value |
 |------|-------|
 | **Version** | `0.0.9` |
-| **Last Update** | Nov 30, 2025 |
+| **Last Update** | Dec 1, 2025 |
 
 ---
 
 
 
 The Pararius Property Scraper is a web scraping tool designed to extract property listings from Pararius.com. It was created to make it easier for renters, buyers, and real estate market researchers to find and analyze available properties in the Netherlands.
+
+
+## 💻 Integration Examples
+
+This repository includes example code showing how to integrate the `pararius` actor into your projects.
+
+You can find example implementations in the [`examples/`](./examples) folder:
+- **TypeScript/JavaScript**: See [`examples/typescript/`](./examples/typescript) for a complete TypeScript example
+- **Python**: See [`examples/python/`](./examples/python) for a complete Python example
+
+Each example includes:
+- Ready-to-use code templates
+- Setup instructions
+- Documentation links
+
+---
+
 
 ## Use Cases
 
